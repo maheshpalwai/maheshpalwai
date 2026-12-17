@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">Mahesh Palwai</title>
+  <desc id="desc">AI systems and full-stack engineering</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1020"/>
+      <stop offset="0.58" stop-color="#111a32"/>
+      <stop offset="1" stop-color="#152545"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7c9cff"/>
+      <stop offset="1" stop-color="#63e6be"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#a9baff" stroke-opacity=".07" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#516bd8" stop-opacity=".3"/>
+      <stop offset="1" stop-color="#516bd8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="300" rx="24" fill="url(#bg)"/>
+  <rect width="1200" height="300" rx="24" fill="url(#grid)"/>
+  <ellipse cx="1010" cy="150" rx="290" ry="220" fill="url(#glow)"/>
+  <path d="M0 260H1200" stroke="#91a5ff" stroke-opacity=".13"/>
+  <rect x="64" y="58" width="5" height="178" rx="2.5" fill="url(#accent)"/>
+  <text x="96" y="126" fill="#f0f4ff" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="55" font-weight="700" letter-spacing="-1.5">Mahesh Palwai</text>
+  <text x="99" y="166" fill="#aebcde" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="18" font-weight="600" letter-spacing="3">AI SYSTEMS  /  FULL-STACK ENGINEERING</text>
+  <rect x="99" y="194" width="72" height="3" rx="1.5" fill="url(#accent)"/>
+  <text x="99" y="224" fill="#c7d2ec" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="17">Building software that makes complex things clearer.</text>
+  <g fill="none" stroke="#91a5ff" stroke-opacity=".62" stroke-width="1.5">
+    <path d="M850 84L940 125L1040 75L1120 124M940 125L970 213L1080 211L1120 124M1040 75L1080 211"/>
+    <circle cx="850" cy="84" r="7" fill="#101831"/><circle cx="940" cy="125" r="10" fill="#172545"/>
+    <circle cx="1040" cy="75" r="6" fill="#63e6be" stroke="none"/><circle cx="1120" cy="124" r="8" fill="#101831"/>
+    <circle cx="970" cy="213" r="6" fill="#7c9cff" stroke="none"/><circle cx="1080" cy="211" r="9" fill="#172545"/>
+  </g>
+  <g fill="#a9baff" fill-opacity=".55">
+    <circle cx="823" cy="193" r="2"/><circle cx="1162" cy="80" r="2"/><circle cx="1142" cy="224" r="2"/>
+    <circle cx="903" cy="60" r="2"/><circle cx="1000" cy="250" r="2"/>
+  </g>
+</svg>

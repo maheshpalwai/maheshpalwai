@@ -1,62 +1,51 @@
 <div align="center">
 
-# Mahesh Palwai
+<a href="https://github.com/maheshpalwai"><img src="assets/profile-header.svg" alt="Mahesh Palwai — AI systems and full-stack engineering" width="100%"></a>
 
-**Building practical AI systems and full-stack products**
+### I turn complex ideas into useful software.
 
-[![GitHub followers](https://img.shields.io/github/followers/maheshpalwai?style=for-the-badge&logo=github&label=Followers&color=0A66C2)](https://github.com/maheshpalwai?tab=followers)
-[![GitHub stars](https://img.shields.io/github/stars/maheshpalwai?style=for-the-badge&logo=github&label=Stars&color=0A66C2)](https://github.com/maheshpalwai?tab=repositories)
+AI-powered products · Code intelligence · Full-stack engineering
 
-</div>
-
-## About
-
-I design and build AI-powered applications, backend systems, and modern dashboards. My work focuses on turning complex information into useful tools with clear workflows and measurable outcomes.
-
-- **AI:** RAG, agentic workflows, code intelligence, and financial research
-- **Backend:** APIs, data pipelines, and enterprise knowledge systems
-- **Frontend:** Responsive dashboards and full-stack web applications
-
-## Featured Projects
-
-<table>
-  <tr>
-    <td width="50%">
-      <h3><a href="https://github.com/maheshpalwai/codelens-ai">CodeLens AI</a></h3>
-      AI-powered software architecture analyst using code-aware RAG, hybrid search, dependency graphs, and agentic AI.
-    </td>
-    <td width="50%">
-      <h3><a href="https://github.com/maheshpalwai/troublemap-ai">TroubleMap AI</a></h3>
-      Enterprise knowledge and troubleshooting intelligence platform.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <h3><a href="https://github.com/maheshpalwai/alphatrace-ai">AlphaTrace AI</a></h3>
-      AI-powered financial research platform for investigating market movements using data, news, and evidence.
-    </td>
-    <td width="50%">
-      <h3><a href="https://github.com/maheshpalwai/Farm2Home">Farm2Home</a></h3>
-      Full-stack platform connecting farms and consumers, with a dedicated administration dashboard.
-    </td>
-  </tr>
-</table>
-
-## GitHub Dashboard
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=maheshpalwai&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="Mahesh Palwai's GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=maheshpalwai&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=maheshpalwai&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-161b22?style=flat-square&logo=github&logoColor=white)](https://github.com/maheshpalwai)
+[![Profile views](https://komarev.com/ghpvc/?username=maheshpalwai&style=flat-square&color=5271ff&label=PROFILE+VIEWS)](https://github.com/maheshpalwai)
 
 </div>
 
-## Connect
+---
+
+## Selected work
+
+| Project | What it does |
+|:--|:--|
+| [**CodeLens AI**](https://github.com/maheshpalwai/codelens-ai) | Understands software architecture with code-aware RAG, hybrid search, dependency graphs, and agentic AI. |
+| [**AlphaTrace AI**](https://github.com/maheshpalwai/alphatrace-ai) | Investigates market movements by connecting data, news, and evidence. |
+| [**TroubleMap AI**](https://github.com/maheshpalwai/troublemap-ai) | Enterprise knowledge and troubleshooting intelligence. |
+| [**Farm2Home**](https://github.com/maheshpalwai/Farm2Home) | A farm-to-consumer platform with a dedicated administration dashboard. |
+
+## Toolkit
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-maheshpalwai-181717?style=for-the-badge&logo=github)](https://github.com/maheshpalwai)
+[![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
+[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=222222)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+[![AI systems](https://img.shields.io/badge/AI%20systems-6E56CF?style=flat-square)](https://github.com/maheshpalwai?tab=repositories)
+[![Full stack](https://img.shields.io/badge/Full--stack-2F855A?style=flat-square)](https://github.com/maheshpalwai?tab=repositories)
+
+</div>
+
+## GitHub at a glance
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=maheshpalwai&show_icons=true&hide_border=true&bg_color=0d1117&title_color=8b9cff&text_color=c9d1d9&icon_color=8b9cff&rank_icon=github" alt="GitHub profile statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=maheshpalwai&layout=compact&hide_border=true&bg_color=0d1117&title_color=8b9cff&text_color=c9d1d9" alt="Most-used programming languages" />
+
+</div>
+
+---
+
+<div align="center">
+
+**Thanks for stopping by.** Explore the projects above or [find me on GitHub](https://github.com/maheshpalwai).
 
 </div>
