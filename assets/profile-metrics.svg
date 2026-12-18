@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="480" viewBox="0 0 1200 480" role="img" aria-labelledby="title desc">
   <title id="title">GitHub metrics for Mahesh Palwai</title>
-  <desc id="desc">A glassmorphism dashboard of GitHub contributions, repository, and community metrics. Updated 2026-12-17.</desc>
+  <desc id="desc">A glassmorphism dashboard of GitHub contributions, repository, and community metrics. Updated 2026-12-18.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0a0b1c"/><stop offset=".55" stop-color="#171338"/><stop offset="1" stop-color="#082a39"/></linearGradient>
     <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff" stop-opacity=".14"/><stop offset="1" stop-color="#fff" stop-opacity=".045"/></linearGradient>
@@ -15,7 +15,7 @@
     <ellipse cx="1090" cy="80" rx="230" ry="130" fill="url(#glow)" filter="url(#blur)"/>
     <ellipse cx="130" cy="430" rx="220" ry="120" fill="#11c5bd" fill-opacity=".13" filter="url(#blur)"/>
     <text x="44" y="52" fill="#f4f3ff" font-family="Arial,sans-serif" font-size="25" font-weight="700">GitHub activity snapshot</text>
-    <text x="46" y="77" fill="#aeb0d0" font-family="Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="1.7">LIVE PROFILE METRICS · UPDATED 2026-12-17</text>
+    <text x="46" y="77" fill="#aeb0d0" font-family="Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="1.7">LIVE PROFILE METRICS · UPDATED 2026-12-18</text>
     <rect x="44" y="94" width="1112" height="2" rx="1" fill="url(#shine)" fill-opacity=".75"/>
       <g font-family="Arial,sans-serif">
         <rect x="44" y="112" width="356" height="96" rx="17" fill="url(#glass)" stroke="#fff" stroke-opacity=".18"/>
