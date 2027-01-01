@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="670" viewBox="0 0 1200 670" role="img" aria-labelledby="title desc">
   <title id="title">GitHub metrics for Mahesh Palwai</title>
-  <desc id="desc">A dark glassmorphism analytics dashboard with monthly contributions, language composition, commits, pull requests, reviews, issues, repositories, stars, forks, and followers. Updated 2026-12-31.</desc>
+  <desc id="desc">A dark glassmorphism analytics dashboard with monthly contributions, language composition, commits, pull requests, reviews, issues, repositories, stars, forks, and followers. Updated 2027-01-01.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#181b22"/><stop offset=".58" stop-color="#202832"/><stop offset="1" stop-color="#102a39"/></linearGradient>
     <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff" stop-opacity=".14"/><stop offset="1" stop-color="#fff" stop-opacity=".035"/></linearGradient>
@@ -33,14 +33,14 @@
     <text x="113" y="69" fill="#91a0b0" font-family="Arial,sans-serif" font-size="11">Your open-source activity at a glance</text>
     <rect x="1012" y="30" width="150" height="34" rx="17" fill="url(#glass)" stroke="#fff" stroke-opacity=".16"/>
     <circle cx="1031" cy="47" r="4" fill="#42dfb2"/>
-    <text x="1043" y="51" fill="#d7e2eb" font-family="Arial,sans-serif" font-size="10" font-weight="700" letter-spacing=".7">UPDATED 2026-12-31</text>
+    <text x="1043" y="51" fill="#d7e2eb" font-family="Arial,sans-serif" font-size="10" font-weight="700" letter-spacing=".7">UPDATED 2027-01-01</text>
 
     <g font-family="Arial,sans-serif">
       <rect x="112" y="91" width="332" height="100" rx="17" fill="url(#glass)" stroke="#fff" stroke-opacity=".19"/>
       <rect x="112" y="91" width="332" height="2" rx="1" fill="url(#shine)"/>
       <rect x="130" y="110" width="30" height="30" rx="9" fill="#168dff" fill-opacity=".22"/><path d="M138 130v-8l7-6 7 6v8h-5v-6h-4v6z" fill="#71deff"/>
-      <text x="172" y="121" fill="#abb9c8" font-size="10" font-weight="700" letter-spacing="1.2">CONTRIBUTIONS · 2026 YTD</text>
-      <text x="130" y="166" fill="#f6f9fc" font-size="30" font-weight="700">13</text>
+      <text x="172" y="121" fill="#abb9c8" font-size="10" font-weight="700" letter-spacing="1.2">CONTRIBUTIONS · 2027 YTD</text>
+      <text x="130" y="166" fill="#f6f9fc" font-size="30" font-weight="700">0</text>
       <text x="234" y="165" fill="#62dfca" font-size="10" font-weight="700">ACTIVITY</text>
 
       <rect x="464" y="91" width="332" height="100" rx="17" fill="url(#glass)" stroke="#fff" stroke-opacity=".19"/>
@@ -60,38 +60,35 @@
 
     <rect x="112" y="210" width="672" height="360" rx="19" fill="url(#glass)" stroke="#fff" stroke-opacity=".17"/>
     <text x="136" y="246" fill="#f1f5fa" font-family="Arial,sans-serif" font-size="15" font-weight="700">Contribution activity</text>
-    <text x="136" y="267" fill="#94a2b1" font-family="Arial,sans-serif" font-size="10">Monthly contributions · 2026</text>
+    <text x="136" y="267" fill="#94a2b1" font-family="Arial,sans-serif" font-size="10">Monthly contributions · 2027</text>
     <rect x="685" y="228" width="76" height="25" rx="12" fill="#18c9e8" fill-opacity=".15" stroke="#18c9e8" stroke-opacity=".27"/>
-    <text x="723" y="245" text-anchor="middle" fill="#83e8f4" font-family="Arial,sans-serif" font-size="10" font-weight="700">13 TOTAL</text>
+    <text x="723" y="245" text-anchor="middle" fill="#83e8f4" font-family="Arial,sans-serif" font-size="10" font-weight="700">0 TOTAL</text>
     <path d="M151 325H756M151 380H756M151 435H756M151 490H756" stroke="#c6d9eb" stroke-opacity=".09" stroke-dasharray="3 6"/>
-    <text x="145" y="329" text-anchor="end" fill="#778899" font-family="Arial,sans-serif" font-size="9">10</text>
-      <rect x="164" y="485" width="28" height="3" rx="7" fill="url(#bar)" opacity="0.48"/>
+    <text x="145" y="329" text-anchor="end" fill="#778899" font-family="Arial,sans-serif" font-size="9">0</text>
+      <rect x="164" y="485" width="28" height="3" rx="7" fill="url(#bar)" opacity="0.35"/>
       <text x="178" y="510" text-anchor="middle" fill="#8795a7" font-family="Arial,sans-serif" font-size="10">Jan</text>
-      <rect x="211" y="485" width="28" height="3" rx="7" fill="url(#bar)" opacity="0.48"/>
+      <rect x="211" y="485" width="28" height="3" rx="7" fill="url(#bar)" opacity="0.35"/>
       <text x="225" y="510" text-anchor="middle" fill="#8795a7" font-family="Arial,sans-serif" font-size="10">Feb</text>
-      <rect x="258" y="458" width="28" height="30" rx="7" fill="url(#bar)" opacity="0.58"/>
+      <rect x="258" y="485" width="28" height="3" rx="7" fill="url(#bar)" opacity="0.35"/>
       <text x="272" y="510" text-anchor="middle" fill="#8795a7" font-family="Arial,sans-serif" font-size="10">Mar</text>
-      <text x="272" y="450" text-anchor="middle" fill="#eaf6ff" font-family="Arial,sans-serif" font-size="10" font-weight="700">2</text>
-      <rect x="305" y="473" width="28" height="15" rx="7" fill="url(#bar)" opacity="0.53"/>
+      <rect x="305" y="485" width="28" height="3" rx="7" fill="url(#bar)" opacity="0.35"/>
       <text x="319" y="510" text-anchor="middle" fill="#8795a7" font-family="Arial,sans-serif" font-size="10">Apr</text>
-      <text x="319" y="465" text-anchor="middle" fill="#eaf6ff" font-family="Arial,sans-serif" font-size="10" font-weight="700">1</text>
-      <rect x="352" y="485" width="28" height="3" rx="7" fill="url(#bar)" opacity="0.48"/>
+      <rect x="352" y="485" width="28" height="3" rx="7" fill="url(#bar)" opacity="0.35"/>
       <text x="366" y="510" text-anchor="middle" fill="#8795a7" font-family="Arial,sans-serif" font-size="10">May</text>
-      <rect x="399" y="485" width="28" height="3" rx="7" fill="url(#bar)" opacity="0.48"/>
+      <rect x="399" y="485" width="28" height="3" rx="7" fill="url(#bar)" opacity="0.35"/>
       <text x="413" y="510" text-anchor="middle" fill="#8795a7" font-family="Arial,sans-serif" font-size="10">Jun</text>
-      <rect x="446" y="485" width="28" height="3" rx="7" fill="url(#bar)" opacity="0.48"/>
+      <rect x="446" y="485" width="28" height="3" rx="7" fill="url(#bar)" opacity="0.35"/>
       <text x="460" y="510" text-anchor="middle" fill="#8795a7" font-family="Arial,sans-serif" font-size="10">Jul</text>
-      <rect x="493" y="485" width="28" height="3" rx="7" fill="url(#bar)" opacity="0.48"/>
+      <rect x="493" y="485" width="28" height="3" rx="7" fill="url(#bar)" opacity="0.35"/>
       <text x="507" y="510" text-anchor="middle" fill="#8795a7" font-family="Arial,sans-serif" font-size="10">Aug</text>
-      <rect x="540" y="485" width="28" height="3" rx="7" fill="url(#bar)" opacity="0.48"/>
+      <rect x="540" y="485" width="28" height="3" rx="7" fill="url(#bar)" opacity="0.35"/>
       <text x="554" y="510" text-anchor="middle" fill="#8795a7" font-family="Arial,sans-serif" font-size="10">Sep</text>
-      <rect x="587" y="485" width="28" height="3" rx="7" fill="url(#bar)" opacity="0.48"/>
+      <rect x="587" y="485" width="28" height="3" rx="7" fill="url(#bar)" opacity="0.35"/>
       <text x="601" y="510" text-anchor="middle" fill="#8795a7" font-family="Arial,sans-serif" font-size="10">Oct</text>
-      <rect x="634" y="485" width="28" height="3" rx="7" fill="url(#bar)" opacity="0.48"/>
+      <rect x="634" y="485" width="28" height="3" rx="7" fill="url(#bar)" opacity="0.35"/>
       <text x="648" y="510" text-anchor="middle" fill="#8795a7" font-family="Arial,sans-serif" font-size="10">Nov</text>
-      <rect x="681" y="338" width="28" height="150" rx="7" fill="url(#bar)" opacity="1.00"/>
+      <rect x="681" y="485" width="28" height="3" rx="7" fill="url(#bar)" opacity="0.35"/>
       <text x="695" y="510" text-anchor="middle" fill="#8795a7" font-family="Arial,sans-serif" font-size="10">Dec</text>
-      <text x="695" y="330" text-anchor="middle" fill="#eaf6ff" font-family="Arial,sans-serif" font-size="10" font-weight="700">10</text>
 
     <rect x="800" y="210" width="362" height="360" rx="19" fill="url(#glass)" stroke="#fff" stroke-opacity=".17"/>
     <text x="824" y="246" fill="#f1f5fa" font-family="Arial,sans-serif" font-size="15" font-weight="700">Language mix</text>
@@ -120,7 +117,7 @@
       <rect x="112" y="590" width="168" height="54" rx="13" fill="url(#glass)" stroke="#fff" stroke-opacity=".14"/>
       <circle cx="128" cy="608" r="3" fill="#16b8ef"/>
       <text x="139" y="611" fill="#9cabb9" font-size="9" font-weight="700" letter-spacing="1">COMMITS</text>
-      <text x="128" y="632" fill="#f4f8fc" font-size="17" font-weight="700">7</text>
+      <text x="128" y="632" fill="#f4f8fc" font-size="17" font-weight="700">0</text>
     </g>
     <g font-family="Arial,sans-serif">
       <rect x="292" y="590" width="168" height="54" rx="13" fill="url(#glass)" stroke="#fff" stroke-opacity=".14"/>
